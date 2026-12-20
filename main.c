@@ -4,7 +4,10 @@
 // It was made on the same chromebook.
 
 // This is where it started.
-int main() {
+int main(int argc, char **argv) {
     printf("Hello, World!\n");
+	for (int i=0; i<argc; i++) {
+		printf("%s\n", argv[i]);
+	}
     return 0;
 }
