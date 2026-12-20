@@ -1,13 +1,10 @@
 #include <stdio.h>
-
-// This is a recreation of one of the last coding projects I made on my chromebook via Linux.
-// It was made on the same chromebook.
-
-// This is where it started.
 int main(int argc, char **argv) {
-    printf("Hello, World!\n");
-	for (int i=0; i<argc; i++) {
-		printf("%s\n", argv[i]);
+	for (int i=1; i<argc; i++) {
+		printf("%s", argv[i]);
+		if (i!=argc-1) printf(" ");
+		else printf("\n");
 	}
     return 0;
 }
+// The original goal was a 10-line echo. I did that here. Including this comment.
