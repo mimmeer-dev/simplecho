@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main(int argc, char **argv) {
-	if (argc==1) { printf("USAGE:\nsimplecho [string]\n");
+	if (argc==1) { fprintf(stderr, "USAGE:\nsimplecho [string]\n");
 				  return 1; }
 	for (int i=1; i<argc; i++) {
 		if (i!=argc-1) printf("%s ", argv[i]);
